@@ -929,6 +929,10 @@ final class THRG_PC_Context {
                 $args[ count( $args ) - 1 ][] = $text[ $k ];
             }
         }
+        // A trailing comma in a function call does not add an argument.
+        if ( array() === end( $args ) ) {
+            array_pop( $args );
+        }
         if ( count( $args ) < 2 || count( $args ) > 3 ) {
             return null;
         }
