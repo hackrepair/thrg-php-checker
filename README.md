@@ -109,3 +109,40 @@ Made by [The Hack Repair Guy](https://hackrepair.com/ "The Hack Repair Guy: Word
 - Release builds validate the ZIP and prepare its checksum before replacing the previous files.
 
 See the [full WordPress changelog](readme.txt) for earlier versions.
+
+## Sponsors
+
+**PHP Checker** is free because two companies keep the lights on. Full disclosure: Jim runs both of them. Look closely and you'll spot the same heart in each logo. ❤️🔧
+
+<table>
+  <tr>
+    <td width="200" align="center" valign="middle">
+      <a href="https://tvcnet.com/"><img alt="TVCNet" src=".github/sponsors/tvcnet.png" width="180"></a>
+    </td>
+    <td valign="middle">
+      <a href="https://tvcnet.com/"><b>TVCNet</b></a>: <b>Where your website lives.</b> Privately owned web hosting and website security since 1997.<br><br>
+      <b>Why TVCNet?</b><br>
+      cPanel hosting with LiteSpeed<br>
+      Daily malware scanning<br>
+      Free website migration and backup restoration<br>
+      24/7 support<br><br>
+      🚀 A PHP upgrade goes easier with a host you can actually talk to.<br><br>
+      <a href="https://tvcnet.com/"><b>Visit TVCNet →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="200" align="center" valign="middle">
+      <a href="https://hackrepair.com/"><img alt="HackRepair.com" src=".github/sponsors/hackrepair.png" width="180"></a>
+    </td>
+    <td valign="middle">
+      <a href="https://hackrepair.com/"><b>HackRepair.com</b></a>: <b>Who you call when it gets hacked.</b> WordPress hack repair and malware removal by Jim Walker, The Hack Repair Guy.<br><br>
+      <b>Why HackRepair.com?</b><br>
+      Most sites fixed in 2 hours<br>
+      Flat-fee pricing<br>
+      WordPress and plugin upgrades included<br>
+      A real person in San Diego<br><br>
+      🚨 Upgrade day went sideways, or found files you do not recognize? Call for a <b>free website security review</b>: <b>(619) 479-6637</b><br><br>
+      <a href="https://hackrepair.com/"><b>Visit HackRepair.com →</b></a>
+    </td>
+  </tr>
+</table>
