@@ -124,7 +124,7 @@ See the [full WordPress changelog](readme.txt) for earlier versions.
       “Human Support for Human Professionals”<br><br>
       <b>Why TVCNet?</b><br>
       cPanel hosting with LiteSpeed<br>
-      Daily malware scanning<br>
+      WordPress experts<br>
       Free website migration and backup restoration<br>
       24/7 support<br><br>
       🚀 A PHP upgrade goes easier with a host you can actually talk to.<br><br>
