@@ -112,7 +112,7 @@ See the [full WordPress changelog](readme.txt) for earlier versions.
 
 ## Sponsors
 
-**PHP Checker** is free because two companies keep the lights on. Full disclosure: Jim runs both of them. Look closely and you'll spot the same heart in each logo. ❤️🔧
+**PHP Checker** is free because two companies keep the lights on.
 
 <table>
   <tr>
