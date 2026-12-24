@@ -120,7 +120,8 @@ See the [full WordPress changelog](readme.txt) for earlier versions.
       <a href="https://tvcnet.com/"><img alt="TVCNet" src=".github/sponsors/tvcnet.png" width="180"></a>
     </td>
     <td valign="middle">
-      <a href="https://tvcnet.com/"><b>TVCNet</b></a>: <b>Where your website lives.</b> Privately owned web hosting and website security since 1997.<br><br>
+      <a href="https://tvcnet.com/"><b>TVCNet</b></a>: <b>Where your website lives.</b> One of the highest-rated WordPress and cPanel web hosting companies in North America since 1997.<br>
+      “Human Support for Human Professionals”<br><br>
       <b>Why TVCNet?</b><br>
       cPanel hosting with LiteSpeed<br>
       Daily malware scanning<br>
